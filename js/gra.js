@@ -1,4 +1,4 @@
-/* KapiQRHunt – odpowiedzi, szyfrowanie stacji, trasy i litery hasła; wspólne dla nauczyciela, telefonu ucznia i Node */
+/* CappyQRHunt – odpowiedzi, szyfrowanie stacji, trasy i litery hasła; wspólne dla nauczyciela, telefonu ucznia i Node */
 (function (g) {
   'use strict';
   const G = g.GRA = {}, C = g.crypto, te = new TextEncoder(), td = new TextDecoder(), IT = 60000;

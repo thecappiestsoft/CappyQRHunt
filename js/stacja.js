@@ -1,4 +1,4 @@
-/* KapiQRHunt – strona stacji na telefonie ucznia; wszystko jest w adresie po znaku #, nic nie jest wysyłane */
+/* CappyQRHunt – strona stacji na telefonie ucznia; wszystko jest w adresie po znaku #, nic nie jest wysyłane */
 (function () {
   'use strict';
   const { h, ik } = KT, m = document.getElementById('st'), KLUCZ = 'kapi-qrhunt-uczen'; let st = null, en = false, proba = 0;

@@ -1,5 +1,7 @@
 # CappyQRHunt – gra terenowa z kodami QR
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyQRHunt na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyqrhunt/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyQRHunt/**
 
 Narzędzie dla nauczyciela. Wpisujesz zagadki, drukujesz kartki z kodami i rozwieszasz je w szkole. Uczniowie skanują kody aparatem telefonu, a po dobrej odpowiedzi dostają literę hasła i wskazówkę, dokąd iść.

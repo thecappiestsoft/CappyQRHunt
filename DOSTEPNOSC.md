@@ -20,6 +20,7 @@ Błędy WCAG w axe przed i po poprawkach: 48 → 0. Liczone łącznie na wszystk
 - [x] Zmiana kolejności, zła odpowiedź i następny krok są ogłaszane (4.1.3)
 - [x] Tabela tras ma nagłówki i przewija się klawiaturą (1.3.1, 2.1.1)
 - [x] Kody QR w podglądzie wydruku mają opis (1.1.1)
+- [x] Obrazek stacji ma pole na własny opis; uczeń dostaje go na telefonie (1.1.1)
 - [x] Konfetti na stronie stacji gaśnie po 5 sekundach (2.2.2)
 - [x] „Mniej ruchu” w oknie „Dane i ustawienia” zatrzymuje animacje (2.2.2)
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
@@ -28,11 +29,11 @@ Błędy WCAG w axe przed i po poprawkach: 48 → 0. Liczone łącznie na wszystk
 
 ## Do zrobienia
 
-- [ ] Obrazek stacji ma tylko ogólny opis „Obrazek do stacji N”. Potrzebne jest pole na własny opis (1.1.1).
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
 
+- Bez wpisanego opisu obrazek ma tylko nazwę „Obrazek do stacji N”.
 - Zeskanowanie kodu wymaga aparatu i dojścia do stacji. Bez telefonu zostaje wersja „Bez telefonów”.
 
 ## Zgłaszanie problemów
